@@ -1,0 +1,17 @@
+### Commonly Used Markdown Syntax
+
+`# Header`
+
+`* List item` or `- List item`
+
+`**Bold item**`
+
+`- [ ] Checklist`
+
+`#975`
+
+A # followed by the number of an issue or pull request (without a space) in the same repository will create a crosslink.
+
+`:smiley:`
+
+Simply start any emoji id with `:`  😆 
