@@ -1,3 +1,3 @@
 Welcome to the omezgithub wiki!
 
-Git
+[Git](https://github.com/omezgithub/omezgithub/wiki/Git)
