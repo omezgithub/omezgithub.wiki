@@ -8,3 +8,6 @@
 8. `git add README.md`
 9. `git status`
 10. `git push --set-upstream origin add-README.md`
+11. `notepad++ AnotherFile.md`
+12. `git add AnotherFile.md`
+13. `git commit -m "Added a new file AnotherFile.md file"`
