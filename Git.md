@@ -1,3 +1,5 @@
+[Git steps example]
+
 ### Commonly Used Markdown Syntax
 
 `# Header`
