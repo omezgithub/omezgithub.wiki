@@ -4,10 +4,8 @@
 4. `cd <REPOSITORY-NAME>`
 5. `git status`
 6. `git checkout -b <BRANCH-NAME>`
-7. `notepad++ README.md`
-8. `git add README.md`
+7. `notepad++ NewFile.md`
+8. `git add NewFile.md`
+9. `git commit -m "Added a new file NewFile.md"`
 9. `git status`
-10. `git push --set-upstream origin add-README.md`
-11. `notepad++ AnotherFile.md`
-12. `git add AnotherFile.md`
-13. `git commit -m "Added a new file AnotherFile.md file"`
+10. `git push`
