@@ -19,3 +19,7 @@
 18. `git checkout main`
 19. `git pull`
 20. `git branch --all`
+21. `git branch --merged`
+22. `git branch -d <branch-name>`
+23. `git branch --all`
+24. `git pull --prune`* (configuration option applied: `git config --global fetch.prune true`)
