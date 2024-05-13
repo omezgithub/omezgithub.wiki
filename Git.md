@@ -1,4 +1,4 @@
-[Git steps example]
+[Git steps example](https://github.com/omezgithub/omezgithub/wiki/Git-steps-example#git-steps-example)
 
 ### Commonly Used Markdown Syntax
 
