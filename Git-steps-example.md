@@ -1,3 +1,5 @@
+# Git steps example
+
 1. Create the repository on GitHub
 2. Copy the URL for the repository.
 3. `git clone <CLONE-URL>`
