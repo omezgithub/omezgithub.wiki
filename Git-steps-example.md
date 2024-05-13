@@ -7,5 +7,15 @@
 7. `notepad++ NewFile.md`
 8. `git add NewFile.md`
 9. `git commit -m "Added a new file NewFile.md"`
-9. `git status`
-10. `git push`
+10. `git status`
+11. `git push`
+12. Navigate to your Pull Request on GitHub
+13. Click Conversation
+14. Click the Merge pull request
+15. Click Confirm merge
+16. Click Delete branch
+17. Click Issues and confirm your original issue has been closed
+### Update Local Repository
+18. `git checkout main`
+19. `git pull`
+20. `git branch --all`
