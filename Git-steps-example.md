@@ -23,3 +23,5 @@
 22. `git branch -d <branch-name>`
 23. `git branch --all`
 24. `git pull --prune`* (configuration option applied: `git config --global fetch.prune true`)
+
+[Viewing Local Project History](https://github.com/omezgithub/omezgithub/wiki/Viewing-Local-Project-History)
