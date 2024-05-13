@@ -7,3 +7,4 @@
 7. `notepad++ README.md`
 8. `git add README.md`
 9. `git status`
+10. `git push --set-upstream origin add-README.md`
