@@ -17,7 +17,7 @@
 15. Click Confirm merge
 16. Click Delete branch
 17. Click Issues and confirm your original issue has been closed
-### Update Local Repository
+## Update Local Repository
 18. `git checkout main`
 19. `git pull`
 20. `git branch --all`
