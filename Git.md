@@ -1,3 +1,5 @@
+[The Official GitHub Training Manual](https://githubtraining.github.io/training-manual/#/)
+
 [Steps example](https://github.com/omezgithub/omezgithub/wiki/Git-steps-example#git-steps-example)
 
 ### Commonly Used Markdown Syntax
